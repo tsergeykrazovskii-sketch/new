@@ -1,0 +1,631 @@
+{
+  "slug": "gollivud",
+  "niche": "grooming",
+  "style": "butik",
+  "timezone": "Europe/Moscow",
+  "demoLabel": "Демо сайта для груминг-салона «Голливуд» · данные из открытых источников · не официальный сайт",
+  "_sources": [
+    "Яндекс https://yandex.ru/maps/org/hollywood/49299361717/ — 5,0 / 363, «Хорошее место 2026», прайс 62 позиции",
+    "2ГИС https://2gis.ru/moscow/firm/70000001063817021 — 4,9 / 49; запись в YCLIENTS",
+    "Telegram @hollywoodgrooming",
+    "Досье: лиды/Голливуд (Москва).md; разбор: разборы/Голливуд (Москва).md (данные проверены исследователем 15.12.2026)",
+    "Фото: 6 из карточки Яндекс Карт (gallery), 15.12.2026",
+    "Отзывы: 4 из последних 50 на Яндекс Картах (5 звёзд, текст без правок, имена сокращены), собраны 15.12.2026"
+  ],
+  "_todo": [
+    "Грумеры — заглушки (портреты и имена для примера, имена вымышленные); баннер и плитки категорий — из шаблона; в галерее — фото из карточки Яндекса",
+    "Длительность услуг — типовая (для расчёта окон записи), уточнить у владельца",
+    "Расписание: грумеры и их график — уточнить; пока все работают по часам салона",
+    "логотип и фото в хорошем качестве — у владельца",
+    "реквизиты для подвала и политики ПД",
+    "свой домен hw-grooming.ru (до 08.07.2027, стоит в 2ГИС) открывает ошибку Tilda — новый сайт можно поставить на него",
+    "в Яндексе сайт не указан",
+    "опечатки «Менй-кун», «Голливудских комплекс» в карточке — на демо исправлено",
+    "сейчас запись в YCLIENTS — можно оставить: schedule.mode external",
+    "логотип (в этой партии не брали — на демо название текстом)"
+  ],
+  "brand": {
+    "name": "Голливуд",
+    "kind": "Груминг-салон"
+  },
+  "contacts": {
+    "city": "Москва",
+    "address": "Коммунарка, Саларьевская ул., 9",
+    "addressNote": "1 этаж, слева от стоматологии",
+    "metro": "",
+    "phone": "+7 915 302-58-88",
+    "phoneHref": "+79153025888",
+    "hoursShort": "Ежедневно 10:00–21:00",
+    "yandexMaps": "https://yandex.ru/maps/org/hollywood/49299361717/",
+    "twoGis": "https://2gis.ru/moscow/firm/70000001063817021",
+    "messengers": [
+      {
+        "label": "WhatsApp",
+        "icon": "message",
+        "url": "https://wa.me/79153025888"
+      },
+      {
+        "label": "Telegram",
+        "icon": "send",
+        "url": "https://t.me/hollywoodgrooming"
+      }
+    ]
+  },
+  "hours": [
+    [
+      "10:00",
+      "21:00"
+    ],
+    [
+      "10:00",
+      "21:00"
+    ],
+    [
+      "10:00",
+      "21:00"
+    ],
+    [
+      "10:00",
+      "21:00"
+    ],
+    [
+      "10:00",
+      "21:00"
+    ],
+    [
+      "10:00",
+      "21:00"
+    ],
+    [
+      "10:00",
+      "21:00"
+    ]
+  ],
+  "nav": [
+    {
+      "id": "services",
+      "label": "Услуги"
+    },
+    {
+      "id": "gallery",
+      "label": "Работы"
+    },
+    {
+      "id": "staff",
+      "label": "Грумеры"
+    },
+    {
+      "id": "reviews",
+      "label": "Отзывы"
+    },
+    {
+      "id": "contacts",
+      "label": "Контакты"
+    }
+  ],
+  "hero": {
+    "title": "Груминг-салон «Голливуд» в Саларьево",
+    "lead": "Стрижка, вычёсывание, тримминг и SPA для собак от S до XXL, комплексы для кошек и мейн-кунов. Выберите размер, цена посчитается сама. Ежедневно с 10 до 21.",
+    "cta": "Записаться онлайн",
+    "secondary": "Услуги и цены",
+    "proof": [
+      {
+        "source": "Яндекс Карты",
+        "rating": "5,0",
+        "count": 363,
+        "url": "https://yandex.ru/maps/org/hollywood/49299361717/reviews/"
+      },
+      {
+        "source": "2ГИС",
+        "rating": "4,9",
+        "count": 49,
+        "url": "https://2gis.ru/moscow/firm/70000001063817021"
+      }
+    ],
+    "image": "https://demo.top-in.ru/assets/img/grooming/hero.webp",
+    "imageAlt": "Грумер расчёсывает пушистого шпица",
+    "widget": {
+      "type": "estimate",
+      "variants": true,
+      "title": "Сколько стоит груминг",
+      "serviceLabel": "Услуга",
+      "defaultBrand": 0,
+      "services": [
+        "cut"
+      ],
+      "cta": "Записаться на это время",
+      "note": "Цены — по прайсу салона. Точную цену грумер скажет после осмотра шерсти."
+    }
+  },
+  "staff": [
+    {
+      "id": "g1",
+      "name": "Анна",
+      "dative": "Анне",
+      "role": "Старший грумер",
+      "img": "https://demo.top-in.ru/assets/img/grooming/staff-1.webp",
+      "_placeholder": true
+    },
+    {
+      "id": "g2",
+      "name": "Валерия",
+      "dative": "Валерии",
+      "role": "Грумер",
+      "img": "https://demo.top-in.ru/assets/img/grooming/staff-2.webp",
+      "_placeholder": true
+    },
+    {
+      "id": "g3",
+      "name": "Кирилл",
+      "dative": "Кириллу",
+      "role": "Грумер",
+      "img": "https://demo.top-in.ru/assets/img/grooming/staff-3.webp",
+      "_placeholder": true
+    },
+    {
+      "id": "g4",
+      "name": "Алёна",
+      "dative": "Алёне",
+      "role": "Грумер",
+      "img": "https://demo.top-in.ru/assets/img/grooming/staff-4.webp",
+      "_placeholder": true
+    }
+  ],
+  "services": [
+    {
+      "category": "Собаки",
+      "items": [
+        {
+          "id": "cut",
+          "name": "Комплекс «Стрижка»",
+          "desc": "",
+          "duration": 150,
+          "price": {
+            "value": 4800,
+            "from": false
+          }
+        },
+        {
+          "id": "hyg",
+          "name": "Гигиенический уход",
+          "desc": "S, до 5 кг — 3 300 ₽; M, до 10 кг — 4 100 ₽; L, до 20 кг — 4 900 ₽; XL, до 35 кг — 5 900 ₽; XXL, от 35 кг — 6 900 ₽",
+          "duration": 90,
+          "price": {
+            "value": 3300,
+            "from": true
+          },
+          "flat": true
+        },
+        {
+          "id": "comb",
+          "name": "Комплекс «Вычёсывание»",
+          "desc": "S, до 5 кг — 4 300 ₽; M, до 10 кг — 4 700 ₽; L, до 20 кг — 5 200 ₽; XL, до 35 кг — 6 800 ₽; XXL, от 35 кг — 8 400 ₽",
+          "duration": 120,
+          "price": {
+            "value": 4300,
+            "from": true
+          },
+          "flat": true
+        },
+        {
+          "id": "wash",
+          "name": "Купание и сушка",
+          "desc": "S, до 5 кг — 2 100 ₽; M, до 10 кг — 2 600 ₽; L, до 20 кг — 3 150 ₽; XL, до 35 кг — 3 800 ₽; XXL, от 35 кг — 4 500 ₽",
+          "duration": 60,
+          "price": {
+            "value": 2100,
+            "from": true
+          },
+          "flat": true
+        },
+        {
+          "id": "h-comb",
+          "name": "Голливудский вычес",
+          "desc": "S, до 5 кг — 4 900 ₽; M, до 10 кг — 5 400 ₽; L, до 20 кг — 6 000 ₽; XL, до 35 кг — 7 700 ₽; XXL, от 35 кг — 9 300 ₽",
+          "duration": 150,
+          "price": {
+            "value": 4900,
+            "from": true
+          },
+          "flat": true
+        },
+        {
+          "id": "h-cut",
+          "name": "Голливудская стрижка",
+          "desc": "S, до 5 кг — 5 300 ₽; M, до 10 кг — 6 400 ₽; L, до 20 кг — 7 700 ₽",
+          "duration": 180,
+          "price": {
+            "value": 5300,
+            "from": true
+          },
+          "flat": true
+        },
+        {
+          "id": "trim",
+          "name": "Комплекс «Тримминг»",
+          "desc": "S, до 5 кг — 5 900 ₽; M, до 10 кг — 7 800 ₽; L, до 20 кг — 9 800 ₽",
+          "duration": 180,
+          "price": {
+            "value": 5900,
+            "from": true
+          },
+          "flat": true
+        },
+        {
+          "id": "h-trim",
+          "name": "Голливудский тримминг",
+          "desc": "S, до 5 кг — 6 200 ₽; M, до 10 кг — 7 800 ₽; L, до 20 кг — 9 500 ₽",
+          "duration": 210,
+          "price": {
+            "value": 6200,
+            "from": true
+          },
+          "flat": true
+        }
+      ],
+      "img": "https://demo.top-in.ru/assets/img/grooming/cat-dogs.webp",
+      "icon": "paw",
+      "from": "от 2 100 ₽"
+    },
+    {
+      "category": "Кошки",
+      "items": [
+        {
+          "id": "cat",
+          "name": "Комплекс для кошки",
+          "desc": "Голливудский комплекс — 5 800 ₽",
+          "duration": 120,
+          "price": {
+            "value": 5300,
+            "from": false
+          },
+          "flat": true
+        },
+        {
+          "id": "cat-cut",
+          "name": "Стрижка кошки",
+          "desc": "",
+          "duration": 90,
+          "price": {
+            "value": 4300,
+            "from": false
+          },
+          "flat": true
+        },
+        {
+          "id": "cat-comb",
+          "name": "Вычёсывание кошки",
+          "desc": "Купание и сушка — 2 800 ₽",
+          "duration": 60,
+          "price": {
+            "value": 2900,
+            "from": false
+          },
+          "flat": true
+        },
+        {
+          "id": "coon",
+          "name": "Комплекс для мейн-куна",
+          "desc": "Голливудский — 6 200 ₽; стрижка — 4 800 ₽; вычёсывание — 3 200 ₽",
+          "duration": 150,
+          "price": {
+            "value": 5600,
+            "from": false
+          },
+          "flat": true
+        }
+      ],
+      "img": "https://demo.top-in.ru/assets/img/grooming/cat-cats.webp",
+      "icon": "cat",
+      "from": "от 2 900 ₽"
+    },
+    {
+      "category": "Уход и SPA",
+      "items": [
+        {
+          "id": "spa",
+          "name": "SPA-ванна",
+          "desc": "С маской по типу шерсти — 2 800 ₽",
+          "duration": 30,
+          "price": {
+            "value": 2100,
+            "from": false
+          },
+          "flat": true
+        },
+        {
+          "id": "mask",
+          "name": "Маска по типу шерсти",
+          "desc": "S и M — 1 200 ₽; L–XXL — 1 900 ₽",
+          "duration": 20,
+          "price": {
+            "value": 1200,
+            "from": true
+          },
+          "flat": true
+        },
+        {
+          "id": "hydra",
+          "name": "Премиум-косметика HYDRA",
+          "desc": "S и M — 1 000 ₽; L–XXL — 1 400 ₽",
+          "duration": 20,
+          "price": {
+            "value": 1000,
+            "from": true
+          },
+          "flat": true
+        },
+        {
+          "id": "belly",
+          "name": "Массаж пузика",
+          "desc": "",
+          "duration": 15,
+          "price": {
+            "value": 500,
+            "from": false
+          },
+          "flat": true
+        }
+      ],
+      "img": "https://demo.top-in.ru/assets/img/grooming/cat-spa.webp",
+      "icon": "sparkle",
+      "from": "от 500 ₽"
+    },
+    {
+      "category": "Дополнительно",
+      "items": [
+        {
+          "id": "creative",
+          "name": "Креативный груминг",
+          "desc": "",
+          "duration": 60,
+          "price": {
+            "value": 1000,
+            "from": false
+          },
+          "flat": true
+        },
+        {
+          "id": "teeth",
+          "name": "Чистка зубов пастой",
+          "desc": "",
+          "duration": 15,
+          "price": {
+            "value": 900,
+            "from": false
+          },
+          "flat": true
+        },
+        {
+          "id": "ears",
+          "name": "Чистка ушей и глаз",
+          "desc": "",
+          "duration": 15,
+          "price": {
+            "value": 600,
+            "from": false
+          },
+          "flat": true
+        },
+        {
+          "id": "top",
+          "name": "Топ-нот или косички",
+          "desc": "",
+          "duration": 15,
+          "price": {
+            "value": 300,
+            "from": false
+          },
+          "flat": true
+        },
+        {
+          "id": "mats",
+          "name": "Разбор колтунов",
+          "desc": "",
+          "duration": 30,
+          "price": {
+            "value": 600,
+            "from": false
+          },
+          "flat": true
+        }
+      ],
+      "img": "https://demo.top-in.ru/assets/img/grooming/cat-spa.webp",
+      "icon": "sparkle",
+      "from": "от 300 ₽"
+    }
+  ],
+  "schedule": {
+    "mode": "own",
+    "off": [],
+    "blocks": []
+  },
+  "booking": {
+    "askStaff": true,
+    "step": 30,
+    "contactMethods": [
+      "Звонок",
+      "WhatsApp",
+      "Telegram"
+    ],
+    "fields": [
+      {
+        "id": "pet",
+        "label": "Кличка и порода",
+        "placeholder": "Например: Бусинка, шпиц",
+        "required": true
+      },
+      {
+        "id": "notes",
+        "label": "Особенности (необязательно)",
+        "placeholder": "Боится фена, первый раз в салоне",
+        "required": false
+      }
+    ],
+    "variants": {
+      "label": "Размер",
+      "items": [
+        {
+          "name": "S, до 5 кг",
+          "k": 1.0,
+          "kd": 1.0
+        },
+        {
+          "name": "M, до 10 кг",
+          "k": 1.1875,
+          "kd": 1.15
+        },
+        {
+          "name": "L, до 20 кг",
+          "k": 1.4375,
+          "kd": 1.35
+        },
+        {
+          "name": "XL, до 35 кг",
+          "k": 1.8542,
+          "kd": 1.68
+        },
+        {
+          "name": "XXL, от 35 кг",
+          "k": 2.2917,
+          "kd": 2.03
+        }
+      ]
+    }
+  },
+  "sections": [
+    "hero",
+    {
+      "type": "perks",
+      "label": "Почему к нам",
+      "items": [
+        {
+          "icon": "star",
+          "title": "5,0 по 363 оценкам",
+          "text": "«Хорошее место 2026»"
+        },
+        {
+          "icon": "paw",
+          "title": "Цена по размеру",
+          "text": "От S до XXL, пять размеров"
+        },
+        {
+          "icon": "sparkle",
+          "title": "SPA-меню",
+          "text": "Ванна, маска, косметика HYDRA"
+        },
+        {
+          "icon": "check",
+          "title": "Кошки и мейн-куны",
+          "text": "Свои комплексы и цены"
+        }
+      ]
+    },
+    {
+      "type": "cats"
+    },
+    {
+      "type": "services",
+      "title": "Услуги и цены",
+      "lead": "Цены по прайсу салона в Яндекс Картах. Выберите размер питомца при записи, цена пересчитается сама."
+    },
+    {
+      "type": "gallery",
+      "title": "Работы",
+      "lead": "Фото из карточки салона на Яндекс Картах.",
+      "items": [
+        {
+          "caption": "",
+          "img": "https://avatars.mds.yandex.net/get-altay/21148955/2a000001a0ce6e7dab19f512bd27de7c43c3/XXXL"
+        },
+        {
+          "caption": "",
+          "img": "https://avatars.mds.yandex.net/get-altay/20410725/2a0000019fa64096a20f42b6c23cc8f86076/XXXL"
+        },
+        {
+          "caption": "",
+          "img": "https://avatars.mds.yandex.net/get-altay/18115183/2a0000019fa67effaf81404e46dc64190752/XXXL"
+        },
+        {
+          "caption": "",
+          "img": "https://avatars.mds.yandex.net/get-altay/10703420/2a0000018a4222d7678e50949ed4e4056722/XXXL"
+        },
+        {
+          "caption": "",
+          "img": "https://avatars.mds.yandex.net/get-altay/16771051/2a000001977d0ae6d7ed8af85bcf49bf1ac8/XXXL"
+        },
+        {
+          "caption": "",
+          "img": "https://avatars.mds.yandex.net/get-altay/16137047/2a000001977d0ae6b8e3799f75adcf792fa0/XXXL"
+        }
+      ]
+    },
+    {
+      "type": "staff",
+      "title": "Грумеры",
+      "lead": "Фото и имена для примера — на сайте будут ваши грумеры."
+    },
+    {
+      "type": "reviews",
+      "title": "Отзывы",
+      "lead": "Настоящие отзывы клиентов с Яндекс Карт.",
+      "items": [
+        {
+          "name": "Ирина",
+          "source": "Яндекс Карты",
+          "date": "22 августа",
+          "rating": 5,
+          "text": "Отличный салон рядом с домом, при первом посещении администратор полностью проконсультировала насчет услуг и записала на стрижку. Мастера хорошие, пёсик довольный и после стрижки самый модный и красивый, придём еще ни раз!"
+        },
+        {
+          "name": "Наталья Т.",
+          "source": "Яндекс Карты",
+          "date": "23 октября",
+          "rating": 5,
+          "text": "Очень хороший салон. Приветливый и профессиональный персонал . Красивая и уютная обстановка. Питомец тоже остался доволен. Ангелине большое спасибо и до новых встреч)))"
+        },
+        {
+          "name": "Евгения",
+          "source": "Яндекс Карты",
+          "date": "25 сентября",
+          "rating": 5,
+          "text": "Обожаем это место Вожу папильона только сюда. У всех мастеров были. Все прекрасные. Но больше всего любим Аделину Спасибо за то что есть такое место для собак на районе ♥️ Цена = качество"
+        },
+        {
+          "name": "Алексей Т.",
+          "source": "Яндекс Карты",
+          "date": "8 января 2025",
+          "rating": 5,
+          "text": "Отличный груминг салон, уютно тепло и светло. Всегда предлагают планшет, чтобы можно было наблюдать за тем как стригут твоего питомца. Мы постоянно стрижём там своего ши тцу. Мастеру Анастасии огромное спасибо за её работу"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Частые вопросы",
+      "items": [
+        {
+          "q": "Где вы находитесь?",
+          "a": "Коммунарка, Саларьевская ул., 9, 1 этаж, слева от стоматологии. Ближайшее метро — «Саларьево»."
+        },
+        {
+          "q": "Когда работаете?",
+          "a": "Ежедневно с 10:00 до 21:00."
+        },
+        {
+          "q": "Как понять размер?",
+          "a": "По весу: S — до 5 кг, M — до 10, L — до 20, XL — до 35, XXL — от 35 кг."
+        },
+        {
+          "q": "Сколько стоит стрижка?",
+          "a": "От 4 800 ₽ за размер S до 11 000 ₽ за XXL."
+        }
+      ]
+    },
+    {
+      "type": "contacts",
+      "title": "Как нас найти"
+    }
+  ],
+  "legal": {}
+}
